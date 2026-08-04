@@ -1,6 +1,6 @@
 # bezel-it-cli
 
-CLI for [Bezel It - Frame Screenshots](https://apps.apple.com/us/app/bezel-it-frame-screenshots/id6444053674)
+CLI for [Bezel It - Frame Screenshots](https://www.bezel-it.com)
 
 Bezel It is an app that lets you put device bezels around images and videos taken on Apple devices.
 
